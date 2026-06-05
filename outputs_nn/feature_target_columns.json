@@ -1,0 +1,26 @@
+{
+  "feature_cols": [
+    "Q_W",
+    "m_dot_mod_kg_s",
+    "n_gr",
+    "AR",
+    "CGR",
+    "A_ms_mm2",
+    "A_per_groove_mm2",
+    "groove_density_1_mm2",
+    "massflow_per_area",
+    "Q_per_area_W_mm2",
+    "AR_times_CGR",
+    "AR_over_CGR",
+    "flow_geom_index",
+    "thermal_load_index"
+  ],
+  "target_cols": [
+    "Tmax_C",
+    "deltaP_mod_Pa",
+    "Re",
+    "u_avg_m_s",
+    "alpha_avg_W_m2K",
+    "Rth_Tmax_vs_Tin_K_W"
+  ]
+}
